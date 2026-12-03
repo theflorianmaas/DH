@@ -1,0 +1,258 @@
+Page Debug
+    Attributes
+        ID               : 0
+        Scope            : local
+        Send Component ID: disabled
+        Width            : 320
+        Locked           : no
+        Fill             : solid color
+        Back. Color      : 0
+    
+    Events
+        Preinitialize Event
+            cov Main.t.val,t8.txt,0
+        
+        Postinitialize Event
+            sendme
+        
+Text t0
+    Attributes
+        ID                  : 2
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 6
+        y coordinate        : 7
+        Width               : 306
+        Height              : 20
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 100
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t1
+    Attributes
+        ID                  : 3
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 6
+        y coordinate        : 30
+        Width               : 306
+        Height              : 20
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 100
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t2
+    Attributes
+        ID                  : 4
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 6
+        y coordinate        : 53
+        Width               : 306
+        Height              : 20
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 100
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t3
+    Attributes
+        ID                  : 5
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 6
+        y coordinate        : 76
+        Width               : 306
+        Height              : 20
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 100
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t4
+    Attributes
+        ID                  : 6
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 6
+        y coordinate        : 99
+        Width               : 306
+        Height              : 20
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 100
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t5
+    Attributes
+        ID                  : 7
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 6
+        y coordinate        : 122
+        Width               : 306
+        Height              : 20
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 100
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t6
+    Attributes
+        ID                  : 8
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 6
+        y coordinate        : 145
+        Width               : 306
+        Height              : 20
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 100
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t7
+    Attributes
+        ID                  : 9
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 6
+        y coordinate        : 168
+        Width               : 306
+        Height              : 20
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 100
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t8
+    Attributes
+        ID                  : 10
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 6
+        y coordinate        : 198
+        Width               : 130
+        Height              : 20
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 100
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Picture p0
+    Attributes
+        ID               : 1
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 274
+        y coordinate     : 195
+        Width            : 44
+        Height           : 40
+        Locked           : no
+        Picture ID       : 44
+    
+    Events
+        Touch Release Event
+            page Settings
+        

@@ -1,0 +1,298 @@
+Page Settings
+    Attributes
+        ID               : 0
+        Scope            : local
+        Send Component ID: disabled
+        Width            : 320
+        Locked           : no
+        Fill             : solid color
+        Back. Color      : 0
+    
+    Events
+        Postinitialize Event
+            sendme
+        
+Variable (int32) cnt
+    Attributes
+        ID    : 6
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Text t0
+    Attributes
+        ID                  : 1
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 35
+        y coordinate        : 15
+        Width               : 100
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Targets
+        Max. Text Size      : 10
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            page Targets
+        
+Text t1
+    Attributes
+        ID                  : 2
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 35
+        y coordinate        : 45
+        Width               : 100
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Programs
+        Max. Text Size      : 10
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            page Programs
+        
+Text t2
+    Attributes
+        ID                  : 4
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 35
+        y coordinate        : 105
+        Width               : 100
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Debug
+        Max. Text Size      : 10
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            page Debug
+        
+Text t3
+    Attributes
+        ID                  : 5
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 211
+        y coordinate        : 148
+        Width               : 100
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Reset
+        Max. Text Size      : 10
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            page Reset
+        
+Text t4
+    Attributes
+        ID                  : 7
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 35
+        y coordinate        : 75
+        Width               : 100
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Set Time
+        Max. Text Size      : 10
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            page Time
+        
+Text t5
+    Attributes
+        ID                  : 8
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 35
+        y coordinate        : 135
+        Width               : 100
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Language
+        Max. Text Size      : 10
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            page Language
+        
+Text t6
+    Attributes
+        ID                  : 9
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 35
+        y coordinate        : 165
+        Width               : 100
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : WIFI
+        Max. Text Size      : 10
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            page Wifi
+        
+Text t7
+    Attributes
+        ID                  : 10
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 35
+        y coordinate        : 195
+        Width               : 195
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Calibrate touch
+        Max. Text Size      : 20
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            touch_j
+        
+Text t8
+    Attributes
+        ID                  : 11
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 169
+        y coordinate        : 75
+        Width               : 139
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Adjustments
+        Max. Text Size      : 20
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            page Adjustments
+        
+Picture p0
+    Attributes
+        ID               : 3
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 274
+        y coordinate     : 195
+        Width            : 44
+        Height           : 40
+        Locked           : no
+        Picture ID       : 44
+    
+    Events
+        Touch Release Event
+            page Main
+        

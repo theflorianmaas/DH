@@ -1,0 +1,1205 @@
+Page Meteo
+    Attributes
+        ID               : 0
+        Scope            : local
+        Send Component ID: disabled
+        Width            : 320
+        Locked           : no
+        Fill             : solid color
+        Back. Color      : 0
+    
+    Events
+        Preinitialize Event
+            t_dd_meteo.val=Main.t_dd.val
+            t_ddd_meteo.txt=Main.t_ddd.txt
+            t_date_meteo.txt=Main.t_date.txt
+            t_hh_meteo.val=Main.t_hh.val
+            t_mm_meteo.val=Main.t_mm.val
+            pD1_.pic=Main.pD1.val
+            pD2_.pic=Main.pD2.val
+            pD3_.pic=Main.pD3.val
+            pD4_.pic=Main.pD4.val
+            t1min_.txt=Main.t1min.txt
+            t1max_.txt=Main.t1max.txt
+            t2min_.txt=Main.t2min.txt
+            t2max_.txt=Main.t2max.txt
+            t3min_.txt=Main.t3min.txt
+            t3max_.txt=Main.t3max.txt
+            t4min_.txt=Main.t4min.txt
+            t4max_.txt=Main.t4max.txt
+            va0.val=Main.t_dd.val+1
+            if(va0.val==8)
+            {
+                va0.val=1
+            }
+            if(va0.val==1)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_1.txt="Mon"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_1.txt="Lun"
+                }
+            }else if(va0.val==2)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_1.txt="Tue"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_1.txt="Mar"
+                }
+            }else if(va0.val==3)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_1.txt="Wed"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_1.txt="Mer"
+                }
+            }else if(va0.val==4)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_1.txt="Thu"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_1.txt="Gio"
+                }
+            }else if(va0.val==5)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_1.txt="Fri"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_1.txt="Ver"
+                }
+            }else if(va0.val==6)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_1.txt="Sat"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_1.txt="Sab"
+                }
+            }else if(va0.val==7)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_1.txt="Sun"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_1.txt="Dom"
+                }
+            }
+            va0.val=va0.val+1
+            if(va0.val==8)
+            {
+                va0.val=1
+            }
+            if(va0.val==1)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_2.txt="Mon"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_2.txt="Lun"
+                }
+            }else if(va0.val==2)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_2.txt="Tue"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_2.txt="Mar"
+                }
+            }else if(va0.val==3)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_2.txt="Wed"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_2.txt="Mer"
+                }
+            }else if(va0.val==4)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_2.txt="Thu"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_2.txt="Gio"
+                }
+            }else if(va0.val==5)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_2.txt="Fri"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_2.txt="Ver"
+                }
+            }else if(va0.val==6)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_2.txt="Sat"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_2.txt="Sab"
+                }
+            }else if(va0.val==7)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_2.txt="Sun"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_2.txt="Dom"
+                }
+            }
+            va0.val=va0.val+1
+            if(va0.val==8)
+            {
+                va0.val=1
+            }
+            if(va0.val==1)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_3.txt="Mon"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_3.txt="Lun"
+                }
+            }else if(va0.val==2)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_3.txt="Tue"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_3.txt="Mar"
+                }
+            }else if(va0.val==3)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_3.txt="Wed"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_3.txt="Mer"
+                }
+            }else if(va0.val==4)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_3.txt="Thu"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_3.txt="Gio"
+                }
+            }else if(va0.val==5)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_3.txt="Fri"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_3.txt="Ver"
+                }
+            }else if(va0.val==6)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_3.txt="Sat"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_3.txt="Sab"
+                }
+            }else if(va0.val==7)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_3.txt="Sun"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_3.txt="Dom"
+                }
+            }
+            va0.val=va0.val+1
+            if(va0.val==8)
+            {
+                va0.val=1
+            }
+            if(va0.val==1)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_4.txt="Mon"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_4.txt="Lun"
+                }
+            }else if(va0.val==2)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_4.txt="Tue"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_4.txt="Mar"
+                }
+            }else if(va0.val==3)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_4.txt="Wed"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_4.txt="Mer"
+                }
+            }else if(va0.val==4)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_4.txt="Thu"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_4.txt="Gio"
+                }
+            }else if(va0.val==5)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_4.txt="Fri"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_4.txt="Ver"
+                }
+            }else if(va0.val==6)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_4.txt="Sat"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_4.txt="Sab"
+                }
+            }else if(va0.val==7)
+            {
+                if(Language.vLanguage.val==0)
+                {
+                    t_4.txt="Sun"
+                }else if(Language.vLanguage.val==1)
+                {
+                    t_4.txt="Dom"
+                }
+            }
+        
+        Postinitialize Event
+            sendme
+        
+Variable (int32) va0
+    Attributes
+        ID    : 14
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (int32) tn
+    Attributes
+        ID    : 15
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (string) tz
+    Attributes
+        ID            : 16
+        Scope         : local
+        Locked        : no
+        Text          : newtxt
+        Max. Text Size: 10
+    
+Number t_dd_meteo
+    Attributes
+        ID                      : 5
+        Scope                   : local
+        Send Component ID       : disabled
+        x coordinate            : 34
+        y coordinate            : 3
+        Width                   : 10
+        Height                  : 18
+        Locked                  : no
+        Fill                    : solid color
+        Style                   : flat
+        Associated Keyboard     : none
+        Font ID                 : 7
+        Back. Color             : 0
+        Font Color              : 64288
+        Horizontal Alignment    : center
+        Vertical Alignment      : center
+        Value                   : 0
+        Significant digits shown: 1
+        Format                  : decimal
+        Word wrap               : disabled
+        Horizontal Spacing      : 0
+        Vertical Spacing        : 0
+    
+Number t_hh_meteo
+    Attributes
+        ID                      : 7
+        Scope                   : local
+        Send Component ID       : disabled
+        x coordinate            : 256
+        y coordinate            : 1
+        Width                   : 29
+        Height                  : 21
+        Locked                  : no
+        Fill                    : solid color
+        Style                   : flat
+        Associated Keyboard     : none
+        Font ID                 : 6
+        Back. Color             : 0
+        Font Color              : 64288
+        Horizontal Alignment    : right
+        Vertical Alignment      : center
+        Value                   : 0
+        Significant digits shown: 2
+        Format                  : decimal
+        Word wrap               : disabled
+        Horizontal Spacing      : 0
+        Vertical Spacing        : 0
+    
+Number t_mm_meteo
+    Attributes
+        ID                      : 8
+        Scope                   : local
+        Send Component ID       : disabled
+        x coordinate            : 291
+        y coordinate            : 1
+        Width                   : 29
+        Height                  : 21
+        Locked                  : no
+        Fill                    : solid color
+        Style                   : flat
+        Associated Keyboard     : none
+        Font ID                 : 6
+        Back. Color             : 0
+        Font Color              : 64288
+        Horizontal Alignment    : left
+        Vertical Alignment      : center
+        Value                   : 0
+        Significant digits shown: 2
+        Format                  : decimal
+        Word wrap               : disabled
+        Horizontal Spacing      : 0
+        Vertical Spacing        : 0
+    
+Text t4
+    Attributes
+        ID                  : 4
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 281
+        y coordinate        : 1
+        Width               : 14
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : :
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t_date_meteo
+    Attributes
+        ID                  : 6
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 88
+        y coordinate        : 3
+        Width               : 149
+        Height              : 18
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 30/09/1961
+        Max. Text Size      : 10
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t1min_
+    Attributes
+        ID                  : 17
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 40
+        y coordinate        : 141
+        Width               : 40
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 10
+        Back. Color         : 0
+        Font Color          : 48286
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : -20
+        Max. Text Size      : 3
+        Word wrap           : disabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t2min_
+    Attributes
+        ID                  : 18
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 112
+        y coordinate        : 142
+        Width               : 40
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 10
+        Back. Color         : 0
+        Font Color          : 48286
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 3
+        Word wrap           : disabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t3min_
+    Attributes
+        ID                  : 19
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 186
+        y coordinate        : 142
+        Width               : 40
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 10
+        Back. Color         : 0
+        Font Color          : 48286
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 3
+        Word wrap           : disabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t4min_
+    Attributes
+        ID                  : 20
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 261
+        y coordinate        : 142
+        Width               : 40
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 10
+        Back. Color         : 0
+        Font Color          : 48286
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 3
+        Word wrap           : disabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t1max_
+    Attributes
+        ID                  : 21
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 40
+        y coordinate        : 116
+        Width               : 40
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 10
+        Back. Color         : 0
+        Font Color          : 63488
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : -20
+        Max. Text Size      : 3
+        Word wrap           : disabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t2max_
+    Attributes
+        ID                  : 22
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 113
+        y coordinate        : 116
+        Width               : 40
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 10
+        Back. Color         : 0
+        Font Color          : 63488
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 3
+        Word wrap           : disabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t3max_
+    Attributes
+        ID                  : 23
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 186
+        y coordinate        : 116
+        Width               : 40
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 10
+        Back. Color         : 0
+        Font Color          : 63488
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 3
+        Word wrap           : disabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t4max_
+    Attributes
+        ID                  : 24
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 261
+        y coordinate        : 116
+        Width               : 40
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 10
+        Back. Color         : 0
+        Font Color          : 63488
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 3
+        Word wrap           : disabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t_1
+    Attributes
+        ID                  : 25
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 17
+        y coordinate        : 33
+        Width               : 54
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Mon
+        Max. Text Size      : 3
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t_2
+    Attributes
+        ID                  : 26
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 89
+        y coordinate        : 33
+        Width               : 54
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Mon
+        Max. Text Size      : 3
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t_3
+    Attributes
+        ID                  : 27
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 162
+        y coordinate        : 33
+        Width               : 54
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Mon
+        Max. Text Size      : 3
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t_4
+    Attributes
+        ID                  : 28
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 238
+        y coordinate        : 33
+        Width               : 54
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Mon
+        Max. Text Size      : 3
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t10
+    Attributes
+        ID                  : 29
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 10
+        y coordinate        : 151
+        Width               : 36
+        Height              : 18
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: right
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Min
+        Max. Text Size      : 4
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t11
+    Attributes
+        ID                  : 30
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 10
+        y coordinate        : 125
+        Width               : 36
+        Height              : 18
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: right
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Max
+        Max. Text Size      : 4
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t12
+    Attributes
+        ID                  : 31
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 83
+        y coordinate        : 125
+        Width               : 36
+        Height              : 18
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: right
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Max
+        Max. Text Size      : 4
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t13
+    Attributes
+        ID                  : 32
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 83
+        y coordinate        : 151
+        Width               : 36
+        Height              : 18
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: right
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Min
+        Max. Text Size      : 4
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t14
+    Attributes
+        ID                  : 33
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 156
+        y coordinate        : 125
+        Width               : 36
+        Height              : 18
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: right
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Max
+        Max. Text Size      : 4
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t15
+    Attributes
+        ID                  : 34
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 156
+        y coordinate        : 151
+        Width               : 36
+        Height              : 18
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: right
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Min
+        Max. Text Size      : 4
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t16
+    Attributes
+        ID                  : 35
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 232
+        y coordinate        : 125
+        Width               : 36
+        Height              : 18
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: right
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Max
+        Max. Text Size      : 4
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t17
+    Attributes
+        ID                  : 36
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 232
+        y coordinate        : 151
+        Width               : 36
+        Height              : 18
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: right
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Min
+        Max. Text Size      : 4
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t_ddd_meteo
+    Attributes
+        ID                  : 37
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 5
+        y coordinate        : 3
+        Width               : 80
+        Height              : 18
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Monday
+        Max. Text Size      : 10
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Picture pBack
+    Attributes
+        ID               : 1
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 270
+        y coordinate     : 191
+        Width            : 44
+        Height           : 40
+        Locked           : no
+        Picture ID       : 44
+    
+    Events
+        Touch Release Event
+            page Main
+        
+Picture p1
+    Attributes
+        ID               : 2
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 0
+        y coordinate     : 24
+        Width            : 320
+        Height           : 3
+        Locked           : no
+        Picture ID       : 2
+    
+Picture p6
+    Attributes
+        ID               : 3
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 0
+        y coordinate     : 184
+        Width            : 320
+        Height           : 3
+        Locked           : no
+        Picture ID       : 2
+    
+Picture pD1_
+    Attributes
+        ID               : 9
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 19
+        y coordinate     : 63
+        Width            : 54
+        Height           : 50
+        Locked           : no
+        Picture ID       : 11
+    
+Picture pD2_
+    Attributes
+        ID               : 10
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 91
+        y coordinate     : 63
+        Width            : 54
+        Height           : 50
+        Locked           : no
+        Picture ID       : 11
+    
+Picture pD3_
+    Attributes
+        ID               : 11
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 164
+        y coordinate     : 63
+        Width            : 54
+        Height           : 50
+        Locked           : no
+        Picture ID       : 12
+    
+Picture pD4_
+    Attributes
+        ID               : 12
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 240
+        y coordinate     : 63
+        Width            : 54
+        Height           : 50
+        Locked           : no
+        Picture ID       : 13
+    
+Timer tmX
+    Attributes
+        ID         : 13
+        Scope      : local
+        Locked     : no
+        Period (ms): 30000
+        Enabled    : yes
+    
+    Events
+        Timer Event
+            t_dd_meteo.val=Main.t_dd.val
+            t_date_meteo.txt=Main.t_date.txt
+            t_hh_meteo.val=Main.t_hh.val
+            t_mm_meteo.val=Main.t_mm.val
+            pD1_.pic=Main.pD1.val
+            pD2_.pic=Main.pD2.val
+            pD3_.pic=Main.pD3.val
+            pD4_.pic=Main.pD4.val
+            t1min_.txt=Main.t1min.txt
+            t1max_.txt=Main.t1max.txt
+            t2min_.txt=Main.t2min.txt
+            t2max_.txt=Main.t2max.txt
+            t3min_.txt=Main.t3min.txt
+            t3max_.txt=Main.t3max.txt
+            t4min_.txt=Main.t4min.txt
+            t4max_.txt=Main.t4max.txt
+            va0.val=Main.t_dd.val+1
+            va0.val=Main.t_dd.val+1
+            if(va0.val==8)
+            {
+                va0.val=1
+            }
+            if(va0.val==1)
+            {
+                t_1.txt="Mon"
+            }else if(va0.val==2)
+            {
+                t_1.txt="Tue"
+            }else if(va0.val==3)
+            {
+                t_1.txt="Wed"
+            }else if(va0.val==4)
+            {
+                t_1.txt="Thu"
+            }else if(va0.val==5)
+            {
+                t_1.txt="Fri"
+            }else if(va0.val==6)
+            {
+                t_1.txt="Sat"
+            }else if(va0.val==7)
+            {
+                t_1.txt="Sun"
+            }
+            va0.val=va0.val+1
+            if(va0.val==8)
+            {
+                va0.val=1
+            }
+            if(va0.val==1)
+            {
+                t_2.txt="Mon"
+            }else if(va0.val==2)
+            {
+                t_2.txt="Tue"
+            }else if(va0.val==3)
+            {
+                t_2.txt="Wed"
+            }else if(va0.val==4)
+            {
+                t_2.txt="Thu"
+            }else if(va0.val==5)
+            {
+                t_2.txt="Fri"
+            }else if(va0.val==6)
+            {
+                t_2.txt="Sat"
+            }else if(va0.val==7)
+            {
+                t_2.txt="Sun"
+            }
+            va0.val=va0.val+1
+            if(va0.val==8)
+            {
+                va0.val=1
+            }
+            if(va0.val==1)
+            {
+                t_3.txt="Mon"
+            }else if(va0.val==2)
+            {
+                t_3.txt="Tue"
+            }else if(va0.val==3)
+            {
+                t_3.txt="Wed"
+            }else if(va0.val==4)
+            {
+                t_3.txt="Thu"
+            }else if(va0.val==5)
+            {
+                t_3.txt="Fri"
+            }else if(va0.val==6)
+            {
+                t_3.txt="Sat"
+            }else if(va0.val==7)
+            {
+                t_3.txt="Sun"
+            }
+            va0.val=va0.val+1
+            if(va0.val==8)
+            {
+                va0.val=1
+            }
+            if(va0.val==1)
+            {
+                t_4.txt="Mon"
+            }else if(va0.val==2)
+            {
+                t_4.txt="Tue"
+            }else if(va0.val==3)
+            {
+                t_4.txt="Wed"
+            }else if(va0.val==4)
+            {
+                t_4.txt="Thu"
+            }else if(va0.val==5)
+            {
+                t_4.txt="Fri"
+            }else if(va0.val==6)
+            {
+                t_4.txt="Sat"
+            }else if(va0.val==7)
+            {
+                t_4.txt="Sun"
+            }
+        

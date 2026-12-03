@@ -1,0 +1,584 @@
+Page Targets
+    Attributes
+        ID               : 0
+        Scope            : local
+        Send Component ID: disabled
+        Width            : 320
+        Locked           : no
+        Fill             : solid color
+        Back. Color      : 0
+    
+    Events
+        Postinitialize Event
+            sendme
+        
+Variable (int32) cnt
+    Attributes
+        ID    : 12
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (string) g_r1to
+    Attributes
+        ID            : 18
+        Scope         : global
+        Locked        : no
+        Text          : newtxt
+        Max. Text Size: 10
+    
+Variable (string) g_r2to
+    Attributes
+        ID            : 19
+        Scope         : global
+        Locked        : no
+        Text          : newtxt
+        Max. Text Size: 10
+    
+Variable (string) g_r3to
+    Attributes
+        ID            : 20
+        Scope         : global
+        Locked        : no
+        Text          : newtxt
+        Max. Text Size: 10
+    
+Variable (string) g_r4to
+    Attributes
+        ID            : 21
+        Scope         : global
+        Locked        : no
+        Text          : newtxt
+        Max. Text Size: 10
+    
+XFloat r1to
+    Attributes
+        ID                      : 13
+        Scope                   : local
+        Send Component ID       : disabled
+        x coordinate            : 153
+        y coordinate            : 27
+        Width                   : 62
+        Height                  : 30
+        Locked                  : no
+        Fill                    : solid color
+        Style                   : flat
+        Associated Keyboard     : none
+        Font ID                 : 6
+        Back. Color             : 0
+        Font Color              : 64288
+        Horizontal Alignment    : center
+        Vertical Alignment      : center
+        Value                   : 180
+        Significant digits left : 2
+        Significant digits right: 1
+        Word wrap               : enabled
+        Horizontal Spacing      : 0
+        Vertical Spacing        : 0
+    
+XFloat r2to
+    Attributes
+        ID                      : 15
+        Scope                   : local
+        Send Component ID       : disabled
+        x coordinate            : 153
+        y coordinate            : 65
+        Width                   : 62
+        Height                  : 30
+        Locked                  : no
+        Fill                    : solid color
+        Style                   : flat
+        Associated Keyboard     : none
+        Font ID                 : 6
+        Back. Color             : 0
+        Font Color              : 64288
+        Horizontal Alignment    : center
+        Vertical Alignment      : center
+        Value                   : 198
+        Significant digits left : 2
+        Significant digits right: 1
+        Word wrap               : enabled
+        Horizontal Spacing      : 0
+        Vertical Spacing        : 0
+    
+XFloat r3to
+    Attributes
+        ID                      : 16
+        Scope                   : local
+        Send Component ID       : disabled
+        x coordinate            : 153
+        y coordinate            : 102
+        Width                   : 62
+        Height                  : 30
+        Locked                  : no
+        Fill                    : solid color
+        Style                   : flat
+        Associated Keyboard     : none
+        Font ID                 : 6
+        Back. Color             : 0
+        Font Color              : 64288
+        Horizontal Alignment    : center
+        Vertical Alignment      : center
+        Value                   : 200
+        Significant digits left : 2
+        Significant digits right: 1
+        Word wrap               : enabled
+        Horizontal Spacing      : 0
+        Vertical Spacing        : 0
+    
+XFloat r4to
+    Attributes
+        ID                      : 17
+        Scope                   : local
+        Send Component ID       : disabled
+        x coordinate            : 153
+        y coordinate            : 140
+        Width                   : 62
+        Height                  : 30
+        Locked                  : no
+        Fill                    : solid color
+        Style                   : flat
+        Associated Keyboard     : none
+        Font ID                 : 6
+        Back. Color             : 0
+        Font Color              : 64288
+        Horizontal Alignment    : center
+        Vertical Alignment      : center
+        Value                   : 205
+        Significant digits left : 2
+        Significant digits right: 1
+        Word wrap               : enabled
+        Horizontal Spacing      : 0
+        Vertical Spacing        : 0
+    
+Text t0
+    Attributes
+        ID                  : 6
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 46
+        y coordinate        : 27
+        Width               : 30
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: right
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : r1
+        Max. Text Size      : 10
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t1
+    Attributes
+        ID                  : 7
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 46
+        y coordinate        : 65
+        Width               : 30
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: right
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : r2
+        Max. Text Size      : 10
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t2
+    Attributes
+        ID                  : 8
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 46
+        y coordinate        : 103
+        Width               : 30
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: right
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : r3
+        Max. Text Size      : 10
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t3
+    Attributes
+        ID                  : 9
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 46
+        y coordinate        : 141
+        Width               : 30
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: right
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : r4
+        Max. Text Size      : 10
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t4
+    Attributes
+        ID                  : 11
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 115
+        y coordinate        : 200
+        Width               : 139
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 20
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Picture p0
+    Attributes
+        ID               : 1
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 271
+        y coordinate     : 194
+        Width            : 44
+        Height           : 40
+        Locked           : no
+        Picture ID       : 44
+    
+    Events
+        Touch Release Event
+            page Settings
+        
+Button b3
+    Attributes
+        ID                        : 2
+        Scope                     : local
+        Send Component ID         : disabled
+        x coordinate              : 123
+        y coordinate              : 27
+        Width                     : 30
+        Height                    : 30
+        Locked                    : no
+        Fill                      : solid color
+        Style                     : 3D auto
+        Font ID                   : 6
+        Back. Color               : 0
+        Back. Picture ID (Pressed): 65534
+        Back. Color (Pressed)     : 0
+        Font Color (Unpressed)    : 64288
+        Font Color (Pressed)      : 0
+        Horizontal Alignment      : center
+        Vertical Alignment        : center
+        State                     : unpressed
+        Text                      : <
+        Max. Text Size            : 10
+        Word wrap                 : disabled
+        Horizontal Spacing        : 0
+        Vertical Spacing          : 0
+    
+    Events
+        Touch Release Event
+            r1to.val=r1to.val-1
+            cov r1to.val,g_r1to.txt,0
+        
+Button b7
+    Attributes
+        ID                        : 3
+        Scope                     : local
+        Send Component ID         : disabled
+        x coordinate              : 123
+        y coordinate              : 65
+        Width                     : 30
+        Height                    : 30
+        Locked                    : no
+        Fill                      : solid color
+        Style                     : 3D auto
+        Font ID                   : 6
+        Back. Color               : 0
+        Back. Picture ID (Pressed): 65534
+        Back. Color (Pressed)     : 0
+        Font Color (Unpressed)    : 64288
+        Font Color (Pressed)      : 0
+        Horizontal Alignment      : center
+        Vertical Alignment        : center
+        State                     : unpressed
+        Text                      : <
+        Max. Text Size            : 10
+        Word wrap                 : disabled
+        Horizontal Spacing        : 0
+        Vertical Spacing          : 0
+    
+    Events
+        Touch Release Event
+            r2to.val=r2to.val-1
+            cov r2to.val,g_r2to.txt,0
+        
+Button b11
+    Attributes
+        ID                        : 4
+        Scope                     : local
+        Send Component ID         : disabled
+        x coordinate              : 123
+        y coordinate              : 103
+        Width                     : 30
+        Height                    : 30
+        Locked                    : no
+        Fill                      : solid color
+        Style                     : 3D auto
+        Font ID                   : 6
+        Back. Color               : 0
+        Back. Picture ID (Pressed): 65534
+        Back. Color (Pressed)     : 0
+        Font Color (Unpressed)    : 64288
+        Font Color (Pressed)      : 0
+        Horizontal Alignment      : center
+        Vertical Alignment        : center
+        State                     : unpressed
+        Text                      : <
+        Max. Text Size            : 10
+        Word wrap                 : disabled
+        Horizontal Spacing        : 0
+        Vertical Spacing          : 0
+    
+    Events
+        Touch Release Event
+            r3to.val=r3to.val-1
+            cov r3to.val,g_r3to.txt,0
+        
+Button b15
+    Attributes
+        ID                        : 5
+        Scope                     : local
+        Send Component ID         : disabled
+        x coordinate              : 123
+        y coordinate              : 141
+        Width                     : 30
+        Height                    : 30
+        Locked                    : no
+        Fill                      : solid color
+        Style                     : 3D auto
+        Font ID                   : 6
+        Back. Color               : 0
+        Back. Picture ID (Pressed): 65534
+        Back. Color (Pressed)     : 0
+        Font Color (Unpressed)    : 64288
+        Font Color (Pressed)      : 0
+        Horizontal Alignment      : center
+        Vertical Alignment        : center
+        State                     : unpressed
+        Text                      : <
+        Max. Text Size            : 10
+        Word wrap                 : disabled
+        Horizontal Spacing        : 0
+        Vertical Spacing          : 0
+    
+    Events
+        Touch Release Event
+            r4to.val=r4to.val-1
+            cov r4to.val,g_r4to.txt,0
+        
+Button bSave
+    Attributes
+        ID                        : 10
+        Scope                     : local
+        Send Component ID         : disabled
+        x coordinate              : 8
+        y coordinate              : 201
+        Width                     : 100
+        Height                    : 30
+        Locked                    : no
+        Fill                      : solid color
+        Style                     : 3D auto
+        Font ID                   : 6
+        Back. Color               : 64328
+        Back. Picture ID (Pressed): 65534
+        Back. Color (Pressed)     : 1024
+        Font Color (Unpressed)    : 0
+        Font Color (Pressed)      : 0
+        Horizontal Alignment      : center
+        Vertical Alignment        : center
+        State                     : unpressed
+        Text                      : Save
+        Max. Text Size            : 10
+        Word wrap                 : disabled
+        Horizontal Spacing        : 0
+        Vertical Spacing          : 0
+    
+    Events
+        Touch Release Event
+            for(cnt.val=0;cnt.val<5;cnt.val++)
+            {
+                printh 50 50 FF FF FF
+            }
+        
+Button b2
+    Attributes
+        ID                        : 14
+        Scope                     : local
+        Send Component ID         : disabled
+        x coordinate              : 213
+        y coordinate              : 27
+        Width                     : 30
+        Height                    : 30
+        Locked                    : no
+        Fill                      : solid color
+        Style                     : 3D auto
+        Font ID                   : 6
+        Back. Color               : 0
+        Back. Picture ID (Pressed): 65534
+        Back. Color (Pressed)     : 0
+        Font Color (Unpressed)    : 64288
+        Font Color (Pressed)      : 0
+        Horizontal Alignment      : center
+        Vertical Alignment        : center
+        State                     : unpressed
+        Text                      : >
+        Max. Text Size            : 10
+        Word wrap                 : disabled
+        Horizontal Spacing        : 0
+        Vertical Spacing          : 0
+    
+    Events
+        Touch Release Event
+            r1to.val=r1to.val+1
+            cov r1to.val,g_r1to.txt,0
+        
+Button b6
+    Attributes
+        ID                        : 22
+        Scope                     : local
+        Send Component ID         : disabled
+        x coordinate              : 213
+        y coordinate              : 65
+        Width                     : 30
+        Height                    : 30
+        Locked                    : no
+        Fill                      : solid color
+        Style                     : 3D auto
+        Font ID                   : 6
+        Back. Color               : 0
+        Back. Picture ID (Pressed): 65534
+        Back. Color (Pressed)     : 0
+        Font Color (Unpressed)    : 64288
+        Font Color (Pressed)      : 0
+        Horizontal Alignment      : center
+        Vertical Alignment        : center
+        State                     : unpressed
+        Text                      : >
+        Max. Text Size            : 10
+        Word wrap                 : disabled
+        Horizontal Spacing        : 0
+        Vertical Spacing          : 0
+    
+    Events
+        Touch Release Event
+            r2to.val=r2to.val+1
+            cov r2to.val,g_r2to.txt,0
+        
+Button b10
+    Attributes
+        ID                        : 23
+        Scope                     : local
+        Send Component ID         : disabled
+        x coordinate              : 213
+        y coordinate              : 103
+        Width                     : 30
+        Height                    : 30
+        Locked                    : no
+        Fill                      : solid color
+        Style                     : 3D auto
+        Font ID                   : 6
+        Back. Color               : 0
+        Back. Picture ID (Pressed): 65534
+        Back. Color (Pressed)     : 0
+        Font Color (Unpressed)    : 64288
+        Font Color (Pressed)      : 0
+        Horizontal Alignment      : center
+        Vertical Alignment        : center
+        State                     : unpressed
+        Text                      : >
+        Max. Text Size            : 10
+        Word wrap                 : disabled
+        Horizontal Spacing        : 0
+        Vertical Spacing          : 0
+    
+    Events
+        Touch Release Event
+            r3to.val=r3to.val+1
+            cov r3to.val,g_r3to.txt,0
+        
+Button b14
+    Attributes
+        ID                        : 24
+        Scope                     : local
+        Send Component ID         : disabled
+        x coordinate              : 213
+        y coordinate              : 141
+        Width                     : 30
+        Height                    : 30
+        Locked                    : no
+        Fill                      : solid color
+        Style                     : 3D auto
+        Font ID                   : 6
+        Back. Color               : 0
+        Back. Picture ID (Pressed): 65534
+        Back. Color (Pressed)     : 0
+        Font Color (Unpressed)    : 64288
+        Font Color (Pressed)      : 0
+        Horizontal Alignment      : center
+        Vertical Alignment        : center
+        State                     : unpressed
+        Text                      : >
+        Max. Text Size            : 10
+        Word wrap                 : disabled
+        Horizontal Spacing        : 0
+        Vertical Spacing          : 0
+    
+    Events
+        Touch Release Event
+            r4to.val=r4to.val+1
+            cov r4to.val,g_r4to.txt,0
+        

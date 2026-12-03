@@ -1,0 +1,2605 @@
+Page Wifi
+    Attributes
+        ID               : 0
+        Scope            : local
+        Send Component ID: disabled
+        Width            : 320
+        Locked           : no
+        Fill             : solid color
+        Back. Color      : 0
+    
+    Events
+        Postinitialize Event
+            v_scope.txt="ssid"
+            t_ssid.bco=64288
+            t_ssid.pco=0
+            t_pass.bco=0
+            t_pass.pco=64288
+            vssid.txt=t_ssid.txt
+        
+Variable (string) v_scope
+    Attributes
+        ID            : 7
+        Scope         : local
+        Locked        : no
+        Text          : ssid
+        Max. Text Size: 10
+    
+Variable (int32) uppercase
+    Attributes
+        ID    : 10
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (string) current_key
+    Attributes
+        ID            : 11
+        Scope         : local
+        Locked        : no
+        Text          : 0
+        Max. Text Size: 10
+    
+Variable (string) vssid
+    Attributes
+        ID            : 60
+        Scope         : global
+        Locked        : no
+        Text          : 
+        Max. Text Size: 30
+    
+Variable (string) vpass
+    Attributes
+        ID            : 61
+        Scope         : global
+        Locked        : no
+        Text          : 
+        Max. Text Size: 30
+    
+Variable (int32) cnt
+    Attributes
+        ID    : 62
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Text t_ssid
+    Attributes
+        ID                  : 2
+        Scope               : global
+        Send Component ID   : disabled
+        x coordinate        : 67
+        y coordinate        : 26
+        Width               : 248
+        Height              : 32
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 1048
+        Border Width        : 1
+        Font ID             : 1
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 100
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            v_scope.txt="ssid"
+            t_ssid.bco=64288
+            t_ssid.pco=0
+            t_pass.bco=0
+            t_pass.pco=64288
+            vssid.txt=t_ssid.txt
+        
+Text t_pass
+    Attributes
+        ID                  : 3
+        Scope               : global
+        Send Component ID   : disabled
+        x coordinate        : 104
+        y coordinate        : 63
+        Width               : 211
+        Height              : 32
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 1048
+        Border Width        : 1
+        Font ID             : 1
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : password
+        Text                : 
+        Max. Text Size      : 100
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            v_scope.txt="passcode"
+            t_ssid.bco=0
+            t_ssid.pco=64288
+            t_pass.bco=64288
+            t_pass.pco=0
+            vpass.txt=t_pass.txt
+        
+Text t3
+    Attributes
+        ID                  : 4
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 4
+        y coordinate        : 25
+        Width               : 56
+        Height              : 32
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 1
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : SSID
+        Max. Text Size      : 100
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t4
+    Attributes
+        ID                  : 5
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 2
+        y coordinate        : 63
+        Width               : 101
+        Height              : 32
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 1
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Passcode
+        Max. Text Size      : 100
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text k1
+    Attributes
+        ID                  : 8
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 10
+        y coordinate        : 105
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 1
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="1"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="1"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text l_shift
+    Attributes
+        ID                  : 9
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 6
+        y coordinate        : 174
+        Width               : 38
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Shift
+        Max. Text Size      : 5
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                uppercase.val=1
+                l_shift.bco=64288
+                l_shift.pco=0
+                r_shift.bco=64288
+                r_shift.pco=0
+            }else if(uppercase.val==1)
+            {
+                uppercase.val=0
+                l_shift.bco=0
+                l_shift.pco=64288
+                r_shift.bco=0
+                r_shift.pco=64288
+            }
+        
+Text k2
+    Attributes
+        ID                  : 12
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 32
+        y coordinate        : 105
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 2
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="2"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="2"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text k4
+    Attributes
+        ID                  : 13
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 76
+        y coordinate        : 105
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 4
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="4"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="4"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text k3
+    Attributes
+        ID                  : 14
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 54
+        y coordinate        : 105
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 3
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="3"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="3"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text k5
+    Attributes
+        ID                  : 15
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 98
+        y coordinate        : 105
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 5
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="5"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="5"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text k6
+    Attributes
+        ID                  : 16
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 120
+        y coordinate        : 105
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 6
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="6"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="6"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text k7
+    Attributes
+        ID                  : 17
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 142
+        y coordinate        : 105
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 7
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="7"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="7"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text k8
+    Attributes
+        ID                  : 18
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 164
+        y coordinate        : 105
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 8
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="8"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="8"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text k9
+    Attributes
+        ID                  : 19
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 186
+        y coordinate        : 105
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 9
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="9"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="9"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text k0
+    Attributes
+        ID                  : 20
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 208
+        y coordinate        : 105
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 0
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="0"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="0"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text k10
+    Attributes
+        ID                  : 21
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 230
+        y coordinate        : 105
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : -
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="-"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="-"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text k11
+    Attributes
+        ID                  : 22
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 252
+        y coordinate        : 105
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : =
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="="
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="="
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t15
+    Attributes
+        ID                  : 23
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 274
+        y coordinate        : 105
+        Width               : 42
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Del
+        Max. Text Size      : 3
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt-1
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt-1
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t0
+    Attributes
+        ID                  : 24
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 45
+        y coordinate        : 128
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : W
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="w"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="W"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t2
+    Attributes
+        ID                  : 25
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 23
+        y coordinate        : 128
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Q
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="q"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="Q"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t5
+    Attributes
+        ID                  : 26
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 67
+        y coordinate        : 128
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : E
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="e"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="E"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t6
+    Attributes
+        ID                  : 27
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 89
+        y coordinate        : 128
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : R
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="r"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="R"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t7
+    Attributes
+        ID                  : 28
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 111
+        y coordinate        : 128
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : T
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="t"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="T"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t8
+    Attributes
+        ID                  : 29
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 133
+        y coordinate        : 128
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Y
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="y"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="Y"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t9
+    Attributes
+        ID                  : 30
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 155
+        y coordinate        : 128
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : U
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="u"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="U"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t10
+    Attributes
+        ID                  : 31
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 177
+        y coordinate        : 128
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : I
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="i"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="I"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t11
+    Attributes
+        ID                  : 32
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 199
+        y coordinate        : 128
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : O
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="o"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="O"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t12
+    Attributes
+        ID                  : 33
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 221
+        y coordinate        : 128
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : P
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="p"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="P"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t13
+    Attributes
+        ID                  : 34
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 243
+        y coordinate        : 128
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : @
+        Max. Text Size      : 2
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="@"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="@"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t14
+    Attributes
+        ID                  : 35
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 265
+        y coordinate        : 128
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : _
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="_"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="_"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t16
+    Attributes
+        ID                  : 36
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 287
+        y coordinate        : 128
+        Width               : 29
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : +
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="+"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="+"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t17
+    Attributes
+        ID                  : 37
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 33
+        y coordinate        : 151
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : A
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="a"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="A"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t18
+    Attributes
+        ID                  : 38
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 55
+        y coordinate        : 151
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : S
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="s"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="S"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t19
+    Attributes
+        ID                  : 39
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 77
+        y coordinate        : 151
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : D
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="d"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="D"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t20
+    Attributes
+        ID                  : 40
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 99
+        y coordinate        : 151
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : F
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="f"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="F"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t21
+    Attributes
+        ID                  : 41
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 121
+        y coordinate        : 151
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : G
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="g"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="G"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t22
+    Attributes
+        ID                  : 42
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 143
+        y coordinate        : 151
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : H
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="h"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="H"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t23
+    Attributes
+        ID                  : 43
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 165
+        y coordinate        : 151
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : J
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="j"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="J"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t24
+    Attributes
+        ID                  : 44
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 187
+        y coordinate        : 151
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : K
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="k"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="K"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t25
+    Attributes
+        ID                  : 45
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 209
+        y coordinate        : 151
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : L
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="l"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="L"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t26
+    Attributes
+        ID                  : 46
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 231
+        y coordinate        : 151
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : ;
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt=";"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt=";"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t27
+    Attributes
+        ID                  : 47
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 253
+        y coordinate        : 151
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : '
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="'"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="'"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+                vssid.txt=t_ssid.txt
+                vpass.txt=t_pass.txt
+            }
+        
+Text t28
+    Attributes
+        ID                  : 48
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 275
+        y coordinate        : 151
+        Width               : 41
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Enter
+        Max. Text Size      : 5
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(v_scope.txt=="ssid")
+            {
+                v_scope.txt="passcode"
+                t_ssid.bco=0
+                t_ssid.pco=64288
+                t_pass.bco=64288
+                t_pass.pco=0
+            }else if(v_scope.txt=="passcode")
+            {
+                v_scope.txt="ssid"
+                t_ssid.bco=64288
+                t_ssid.pco=0
+                t_pass.bco=0
+                t_pass.pco=64288
+            }
+            vssid.txt=t_ssid.txt
+            vpass.txt=t_pass.txt
+        
+Text t29
+    Attributes
+        ID                  : 49
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 44
+        y coordinate        : 174
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Z
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="z"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="Z"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+            }
+            vssid.txt=t_ssid.txt
+            vpass.txt=t_pass.txt
+        
+Text t30
+    Attributes
+        ID                  : 50
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 66
+        y coordinate        : 174
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : X
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="x"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="X"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+            }
+            vssid.txt=t_ssid.txt
+            vpass.txt=t_pass.txt
+        
+Text t31
+    Attributes
+        ID                  : 51
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 88
+        y coordinate        : 174
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : C
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="c"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="C"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+            }
+            vssid.txt=t_ssid.txt
+            vpass.txt=t_pass.txt
+        
+Text t32
+    Attributes
+        ID                  : 52
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 110
+        y coordinate        : 174
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : V
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="v"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="V"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+            }
+            vssid.txt=t_ssid.txt
+            vpass.txt=t_pass.txt
+        
+Text t33
+    Attributes
+        ID                  : 53
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 132
+        y coordinate        : 174
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : B
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="b"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="B"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+            }
+            vssid.txt=t_ssid.txt
+            vpass.txt=t_pass.txt
+        
+Text t34
+    Attributes
+        ID                  : 54
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 154
+        y coordinate        : 174
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : N
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="n"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="N"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+            }
+            vssid.txt=t_ssid.txt
+            vpass.txt=t_pass.txt
+        
+Text t35
+    Attributes
+        ID                  : 55
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 176
+        y coordinate        : 174
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : M
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="m"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="M"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+            }
+            vssid.txt=t_ssid.txt
+            vpass.txt=t_pass.txt
+        
+Text t36
+    Attributes
+        ID                  : 56
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 198
+        y coordinate        : 174
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : ,
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt=","
+            }else if(uppercase.val==1)
+            {
+                current_key.txt=","
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+            }
+            vssid.txt=t_ssid.txt
+            vpass.txt=t_pass.txt
+        
+Text t37
+    Attributes
+        ID                  : 57
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 220
+        y coordinate        : 174
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : .
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="."
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="."
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+            }
+            vssid.txt=t_ssid.txt
+            vpass.txt=t_pass.txt
+        
+Text t38
+    Attributes
+        ID                  : 58
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 242
+        y coordinate        : 174
+        Width               : 22
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : /
+        Max. Text Size      : 1
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                current_key.txt="/"
+            }else if(uppercase.val==1)
+            {
+                current_key.txt="/"
+            }
+            if(v_scope.txt=="ssid")
+            {
+                t_ssid.txt=t_ssid.txt+current_key.txt
+            }else if(v_scope.txt=="passcode")
+            {
+                t_pass.txt=t_pass.txt+current_key.txt
+            }
+            vssid.txt=t_ssid.txt
+            vpass.txt=t_pass.txt
+        
+Text r_shift
+    Attributes
+        ID                  : 59
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 264
+        y coordinate        : 174
+        Width               : 52
+        Height              : 22
+        Locked              : no
+        Fill                : solid color
+        Style               : border
+        Associated Keyboard : none
+        Border Color        : 64288
+        Border Width        : 1
+        Font ID             : 0
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Shift
+        Max. Text Size      : 5
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Press Event
+            if(uppercase.val==0)
+            {
+                uppercase.val=1
+                l_shift.bco=64288
+                l_shift.pco=0
+                r_shift.bco=64288
+                r_shift.pco=0
+            }else if(uppercase.val==1)
+            {
+                uppercase.val=0
+                l_shift.bco=0
+                l_shift.pco=64288
+                r_shift.bco=0
+                r_shift.pco=64288
+            }
+        
+Picture p0
+    Attributes
+        ID               : 1
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 269
+        y coordinate     : 205
+        Width            : 50
+        Height           : 35
+        Locked           : no
+        Picture ID       : 82
+    
+    Events
+        Touch Release Event
+            page Settings
+        
+Button bconn
+    Attributes
+        ID                        : 6
+        Scope                     : local
+        Send Component ID         : on press
+        x coordinate              : 74
+        y coordinate              : 207
+        Width                     : 167
+        Height                    : 27
+        Locked                    : no
+        Fill                      : solid color
+        Style                     : flat
+        Font ID                   : 1
+        Back. Color               : 64288
+        Back. Picture ID (Pressed): 65535
+        Back. Color (Pressed)     : 64288
+        Font Color (Unpressed)    : 65535
+        Font Color (Pressed)      : 0
+        Horizontal Alignment      : center
+        Vertical Alignment        : center
+        State                     : unpressed
+        Text                      : Connect
+        Max. Text Size            : 10
+        Word wrap                 : disabled
+        Horizontal Spacing        : 0
+        Vertical Spacing          : 0
+    
+    Events
+        Touch Press Event
+            vssid.txt=t_ssid.txt
+            vpass.txt=t_pass.txt
+            for(cnt.val=0;cnt.val<5;cnt.val++)
+            {
+                printh 99 99 FF FF FF
+            }
+        

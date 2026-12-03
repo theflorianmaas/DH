@@ -1,0 +1,3741 @@
+Page Programs
+    Attributes
+        ID               : 0
+        Scope            : local
+        Send Component ID: disabled
+        Width            : 320
+        Locked           : no
+        Fill             : solid color
+        Back. Color      : 0
+    
+    Events
+        Postinitialize Event
+            sendme
+        
+Variable (int32) vSelected
+    Attributes
+        ID    : 26
+        Scope : local
+        Locked: no
+        Value : 100
+    
+Variable (string) pname
+    Attributes
+        ID            : 27
+        Scope         : local
+        Locked        : no
+        Text          : p100
+        Max. Text Size: 10
+    
+Variable (string) tlx2
+    Attributes
+        ID            : 65
+        Scope         : local
+        Locked        : no
+        Text          : 11111111
+        Max. Text Size: 8
+    
+Variable (string) tlx1
+    Attributes
+        ID            : 66
+        Scope         : local
+        Locked        : no
+        Text          : 11111111
+        Max. Text Size: 8
+    
+Variable (string) tlx3
+    Attributes
+        ID            : 67
+        Scope         : local
+        Locked        : no
+        Text          : 11111111
+        Max. Text Size: 8
+    
+Variable (string) tlx4
+    Attributes
+        ID            : 68
+        Scope         : local
+        Locked        : no
+        Text          : 11111111
+        Max. Text Size: 8
+    
+Variable (string) tlx5
+    Attributes
+        ID            : 69
+        Scope         : local
+        Locked        : no
+        Text          : 11111111
+        Max. Text Size: 8
+    
+Variable (string) tlx6
+    Attributes
+        ID            : 70
+        Scope         : local
+        Locked        : no
+        Text          : 11111111
+        Max. Text Size: 8
+    
+Variable (int32) tempInt
+    Attributes
+        ID    : 71
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (string) tempStr
+    Attributes
+        ID            : 72
+        Scope         : local
+        Locked        : no
+        Text          : newtxt
+        Max. Text Size: 10
+    
+Variable (int32) tempPart
+    Attributes
+        ID    : 73
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (int32) tempVal
+    Attributes
+        ID    : 74
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (int32) tempPic
+    Attributes
+        ID    : 75
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (int32) tempPartTot
+    Attributes
+        ID    : 76
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (int32) tempPartx
+    Attributes
+        ID    : 77
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (int32) tempX
+    Attributes
+        ID    : 78
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (string) temp
+    Attributes
+        ID            : 80
+        Scope         : local
+        Locked        : no
+        Text          : ""
+        Max. Text Size: 10
+    
+Variable (string) tld
+    Attributes
+        ID            : 81
+        Scope         : local
+        Locked        : no
+        Text          : 1234567
+        Max. Text Size: 7
+    
+Variable (int32) week
+    Attributes
+        ID    : 82
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (int32) dd
+    Attributes
+        ID    : 83
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (int32) tempd
+    Attributes
+        ID    : 84
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (int32) tempdtot
+    Attributes
+        ID    : 85
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (int32) lenx
+    Attributes
+        ID    : 86
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (string) i
+    Attributes
+        ID            : 87
+        Scope         : local
+        Locked        : no
+        Text          : 0
+        Max. Text Size: 7
+    
+Variable (int32) x
+    Attributes
+        ID    : 88
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (int32) ddd
+    Attributes
+        ID    : 89
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (int32) cnt
+    Attributes
+        ID    : 98
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Number w1
+    Attributes
+        ID                      : 54
+        Scope                   : global
+        Send Component ID       : disabled
+        x coordinate            : 0
+        y coordinate            : 62
+        Width                   : 30
+        Height                  : 30
+        Locked                  : no
+        Fill                    : solid color
+        Style                   : flat
+        Associated Keyboard     : none
+        Font ID                 : 6
+        Back. Color             : 0
+        Font Color              : 64288
+        Horizontal Alignment    : center
+        Vertical Alignment      : center
+        Value                   : 1
+        Significant digits shown: all
+        Format                  : decimal
+        Word wrap               : disabled
+        Horizontal Spacing      : 0
+        Vertical Spacing        : 0
+    
+Number w2
+    Attributes
+        ID                      : 55
+        Scope                   : global
+        Send Component ID       : disabled
+        x coordinate            : 27
+        y coordinate            : 62
+        Width                   : 30
+        Height                  : 30
+        Locked                  : no
+        Fill                    : solid color
+        Style                   : flat
+        Associated Keyboard     : none
+        Font ID                 : 6
+        Back. Color             : 0
+        Font Color              : 64288
+        Horizontal Alignment    : center
+        Vertical Alignment      : center
+        Value                   : 2
+        Significant digits shown: all
+        Format                  : decimal
+        Word wrap               : disabled
+        Horizontal Spacing      : 0
+        Vertical Spacing        : 0
+    
+    Events
+        Touch Release Event
+            if(w2.val!=9)
+            {
+                w2.val=9
+            }else
+            {
+                w2.val=2
+            }
+        
+Number w3
+    Attributes
+        ID                      : 56
+        Scope                   : global
+        Send Component ID       : disabled
+        x coordinate            : 54
+        y coordinate            : 62
+        Width                   : 30
+        Height                  : 30
+        Locked                  : no
+        Fill                    : solid color
+        Style                   : flat
+        Associated Keyboard     : none
+        Font ID                 : 6
+        Back. Color             : 0
+        Font Color              : 64288
+        Horizontal Alignment    : center
+        Vertical Alignment      : center
+        Value                   : 3
+        Significant digits shown: all
+        Format                  : decimal
+        Word wrap               : disabled
+        Horizontal Spacing      : 0
+        Vertical Spacing        : 0
+    
+    Events
+        Touch Release Event
+            if(w3.val!=9)
+            {
+                w3.val=9
+            }else
+            {
+                w3.val=3
+            }
+        
+Number w4
+    Attributes
+        ID                      : 57
+        Scope                   : global
+        Send Component ID       : disabled
+        x coordinate            : 80
+        y coordinate            : 62
+        Width                   : 30
+        Height                  : 30
+        Locked                  : no
+        Fill                    : solid color
+        Style                   : flat
+        Associated Keyboard     : none
+        Font ID                 : 6
+        Back. Color             : 0
+        Font Color              : 64288
+        Horizontal Alignment    : center
+        Vertical Alignment      : center
+        Value                   : 4
+        Significant digits shown: all
+        Format                  : decimal
+        Word wrap               : disabled
+        Horizontal Spacing      : 0
+        Vertical Spacing        : 0
+    
+    Events
+        Touch Release Event
+            if(w4.val!=9)
+            {
+                w4.val=9
+            }else
+            {
+                w4.val=4
+            }
+        
+Number w5
+    Attributes
+        ID                      : 58
+        Scope                   : global
+        Send Component ID       : disabled
+        x coordinate            : 107
+        y coordinate            : 62
+        Width                   : 30
+        Height                  : 30
+        Locked                  : no
+        Fill                    : solid color
+        Style                   : flat
+        Associated Keyboard     : none
+        Font ID                 : 6
+        Back. Color             : 0
+        Font Color              : 64288
+        Horizontal Alignment    : center
+        Vertical Alignment      : center
+        Value                   : 5
+        Significant digits shown: all
+        Format                  : decimal
+        Word wrap               : disabled
+        Horizontal Spacing      : 0
+        Vertical Spacing        : 0
+    
+    Events
+        Touch Release Event
+            if(w5.val!=9)
+            {
+                w5.val=9
+            }else
+            {
+                w5.val=5
+            }
+        
+Number w6
+    Attributes
+        ID                      : 59
+        Scope                   : global
+        Send Component ID       : disabled
+        x coordinate            : 134
+        y coordinate            : 62
+        Width                   : 30
+        Height                  : 30
+        Locked                  : no
+        Fill                    : solid color
+        Style                   : flat
+        Associated Keyboard     : none
+        Font ID                 : 6
+        Back. Color             : 0
+        Font Color              : 64288
+        Horizontal Alignment    : center
+        Vertical Alignment      : center
+        Value                   : 6
+        Significant digits shown: all
+        Format                  : decimal
+        Word wrap               : disabled
+        Horizontal Spacing      : 0
+        Vertical Spacing        : 0
+    
+    Events
+        Touch Release Event
+            if(w6.val!=9)
+            {
+                w6.val=9
+            }else
+            {
+                w6.val=6
+            }
+        
+Number w7
+    Attributes
+        ID                      : 60
+        Scope                   : global
+        Send Component ID       : disabled
+        x coordinate            : 161
+        y coordinate            : 62
+        Width                   : 30
+        Height                  : 30
+        Locked                  : no
+        Fill                    : solid color
+        Style                   : flat
+        Associated Keyboard     : none
+        Font ID                 : 6
+        Back. Color             : 0
+        Font Color              : 64288
+        Horizontal Alignment    : center
+        Vertical Alignment      : center
+        Value                   : 7
+        Significant digits shown: all
+        Format                  : decimal
+        Word wrap               : disabled
+        Horizontal Spacing      : 0
+        Vertical Spacing        : 0
+    
+    Events
+        Touch Release Event
+            if(w7.val!=9)
+            {
+                w7.val=9
+            }else
+            {
+                w7.val=7
+            }
+        
+Text t0
+    Attributes
+        ID                  : 62
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 46
+        y coordinate        : 5
+        Width               : 150
+        Height              : 26
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Daily
+        Max. Text Size      : 20
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t1
+    Attributes
+        ID                  : 64
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 115
+        y coordinate        : 203
+        Width               : 139
+        Height              : 30
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 7
+        Back. Color         : 0
+        Font Color          : 64288
+        Horizontal Alignment: left
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : 
+        Max. Text Size      : 20
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+Text t2
+    Attributes
+        ID                  : 90
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 2
+        y coordinate        : 37
+        Width               : 26
+        Height              : 25
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Mo
+        Max. Text Size      : 2
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            if(w1.val!=9)
+            {
+                w1.val=9
+                vis w1,0
+            }else
+            {
+                w1.val=1
+                vis w1,1
+            }
+        
+Text t3
+    Attributes
+        ID                  : 91
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 29
+        y coordinate        : 37
+        Width               : 26
+        Height              : 25
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Tu
+        Max. Text Size      : 2
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            if(w2.val!=9)
+            {
+                w2.val=9
+                vis w2,0
+            }else
+            {
+                w2.val=2
+                vis w2,1
+            }
+        
+Text t4
+    Attributes
+        ID                  : 92
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 56
+        y coordinate        : 37
+        Width               : 26
+        Height              : 25
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : We
+        Max. Text Size      : 2
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            if(w3.val!=9)
+            {
+                w3.val=9
+                vis w3,0
+            }else
+            {
+                w3.val=3
+                vis w3,1
+            }
+        
+Text t5
+    Attributes
+        ID                  : 93
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 83
+        y coordinate        : 37
+        Width               : 26
+        Height              : 25
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Th
+        Max. Text Size      : 2
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            if(w4.val!=9)
+            {
+                w4.val=9
+                vis w4,0
+            }else
+            {
+                w4.val=4
+                vis w4,1
+            }
+        
+Text t6
+    Attributes
+        ID                  : 94
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 110
+        y coordinate        : 37
+        Width               : 26
+        Height              : 25
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Fr
+        Max. Text Size      : 2
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            if(w5.val!=9)
+            {
+                w5.val=9
+                vis w5,0
+            }else
+            {
+                w5.val=5
+                vis w5,1
+            }
+        
+Text t7
+    Attributes
+        ID                  : 95
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 137
+        y coordinate        : 37
+        Width               : 26
+        Height              : 25
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Sa
+        Max. Text Size      : 2
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            if(w6.val!=9)
+            {
+                w6.val=9
+                vis w6,0
+            }else
+            {
+                w6.val=6
+                vis w6,1
+            }
+        
+Text t8
+    Attributes
+        ID                  : 96
+        Scope               : local
+        Send Component ID   : disabled
+        x coordinate        : 164
+        y coordinate        : 37
+        Width               : 26
+        Height              : 25
+        Locked              : no
+        Fill                : solid color
+        Style               : flat
+        Associated Keyboard : none
+        Font ID             : 6
+        Back. Color         : 64288
+        Font Color          : 0
+        Horizontal Alignment: center
+        Vertical Alignment  : center
+        Input Type          : character
+        Text                : Su
+        Max. Text Size      : 2
+        Word wrap           : enabled
+        Horizontal Spacing  : 0
+        Vertical Spacing    : 0
+    
+    Events
+        Touch Release Event
+            if(w7.val!=9)
+            {
+                w7.val=9
+                vis w7,0
+            }else
+            {
+                w7.val=7
+                vis w7,1
+            }
+        
+Picture p0
+    Attributes
+        ID               : 1
+        Scope            : local
+        Send Component ID: on release
+        x coordinate     : 270
+        y coordinate     : 195
+        Width            : 44
+        Height           : 40
+        Locked           : no
+        Picture ID       : 44
+    
+    Events
+        Touch Release Event
+            page Settings
+        
+Picture p123
+    Attributes
+        ID               : 2
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 304
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p123.pic==48)
+            {
+                p123.pic=45
+            }else
+            {
+                p123.pic=p123.pic+1
+            }
+        
+Picture p122
+    Attributes
+        ID               : 3
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 291
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p122.pic==48)
+            {
+                p122.pic=45
+            }else
+            {
+                p122.pic=p122.pic+1
+            }
+        
+Picture p121
+    Attributes
+        ID               : 4
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 278
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p121.pic==48)
+            {
+                p121.pic=45
+            }else
+            {
+                p121.pic=p121.pic+1
+            }
+        
+Picture p120
+    Attributes
+        ID               : 5
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 265
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p120.pic==48)
+            {
+                p120.pic=45
+            }else
+            {
+                p120.pic=p120.pic+1
+            }
+        
+Picture p119
+    Attributes
+        ID               : 6
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 252
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p119.pic==48)
+            {
+                p119.pic=45
+            }else
+            {
+                p119.pic=p119.pic+1
+            }
+        
+Picture p118
+    Attributes
+        ID               : 7
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 239
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p118.pic==48)
+            {
+                p118.pic=45
+            }else
+            {
+                p118.pic=p118.pic+1
+            }
+        
+Picture p117
+    Attributes
+        ID               : 8
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 226
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p117.pic==48)
+            {
+                p117.pic=45
+            }else
+            {
+                p117.pic=p117.pic+1
+            }
+        
+Picture p116
+    Attributes
+        ID               : 9
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 213
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p116.pic==48)
+            {
+                p116.pic=45
+            }else
+            {
+                p116.pic=p116.pic+1
+            }
+        
+Picture p115
+    Attributes
+        ID               : 10
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 200
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p115.pic==48)
+            {
+                p115.pic=45
+            }else
+            {
+                p115.pic=p115.pic+1
+            }
+        
+Picture p114
+    Attributes
+        ID               : 11
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 187
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p114.pic==48)
+            {
+                p114.pic=45
+            }else
+            {
+                p114.pic=p114.pic+1
+            }
+        
+Picture p113
+    Attributes
+        ID               : 12
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 174
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p113.pic==48)
+            {
+                p113.pic=45
+            }else
+            {
+                p113.pic=p113.pic+1
+            }
+        
+Picture p112
+    Attributes
+        ID               : 13
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 161
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p112.pic==48)
+            {
+                p112.pic=45
+            }else
+            {
+                p112.pic=p112.pic+1
+            }
+        
+Picture p111
+    Attributes
+        ID               : 14
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 148
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p111.pic==48)
+            {
+                p111.pic=45
+            }else
+            {
+                p111.pic=p111.pic+1
+            }
+        
+Picture p110
+    Attributes
+        ID               : 15
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 135
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p110.pic==48)
+            {
+                p110.pic=45
+            }else
+            {
+                p110.pic=p110.pic+1
+            }
+        
+Picture p109
+    Attributes
+        ID               : 16
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 122
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p109.pic==48)
+            {
+                p109.pic=45
+            }else
+            {
+                p109.pic=p109.pic+1
+            }
+        
+Picture p108
+    Attributes
+        ID               : 17
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 109
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p108.pic==48)
+            {
+                p108.pic=45
+            }else
+            {
+                p108.pic=p108.pic+1
+            }
+        
+Picture p107
+    Attributes
+        ID               : 18
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 96
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p107.pic==48)
+            {
+                p107.pic=45
+            }else
+            {
+                p107.pic=p107.pic+1
+            }
+        
+Picture p106
+    Attributes
+        ID               : 19
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 83
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p106.pic==48)
+            {
+                p106.pic=45
+            }else
+            {
+                p106.pic=p106.pic+1
+            }
+        
+Picture p105
+    Attributes
+        ID               : 20
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 70
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p105.pic==48)
+            {
+                p105.pic=45
+            }else
+            {
+                p105.pic=p105.pic+1
+            }
+        
+Picture p104
+    Attributes
+        ID               : 21
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 57
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p104.pic==48)
+            {
+                p104.pic=45
+            }else
+            {
+                p104.pic=p104.pic+1
+            }
+        
+Picture p103
+    Attributes
+        ID               : 22
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 44
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p103.pic==48)
+            {
+                p103.pic=45
+            }else
+            {
+                p103.pic=p103.pic+1
+            }
+        
+Picture p102
+    Attributes
+        ID               : 23
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 31
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p102.pic==48)
+            {
+                p102.pic=45
+            }else
+            {
+                p102.pic=p102.pic+1
+            }
+        
+Picture p101
+    Attributes
+        ID               : 24
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 18
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p101.pic==48)
+            {
+                p101.pic=45
+            }else
+            {
+                p101.pic=p101.pic+1
+            }
+        
+Picture p100
+    Attributes
+        ID               : 25
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 5
+        y coordinate     : 104
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p100.pic==48)
+            {
+                p100.pic=45
+            }else
+            {
+                p100.pic=p100.pic+1
+            }
+        
+Picture p147
+    Attributes
+        ID               : 28
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 304
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p147.pic==48)
+            {
+                p147.pic=45
+            }else
+            {
+                p147.pic=p147.pic+1
+            }
+        
+Picture p146
+    Attributes
+        ID               : 29
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 291
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p146.pic==48)
+            {
+                p146.pic=45
+            }else
+            {
+                p146.pic=p146.pic+1
+            }
+        
+Picture p145
+    Attributes
+        ID               : 30
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 278
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p145.pic==48)
+            {
+                p145.pic=45
+            }else
+            {
+                p145.pic=p145.pic+1
+            }
+        
+Picture p144
+    Attributes
+        ID               : 31
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 265
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p144.pic==48)
+            {
+                p144.pic=45
+            }else
+            {
+                p144.pic=p144.pic+1
+            }
+        
+Picture p143
+    Attributes
+        ID               : 32
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 252
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p143.pic==48)
+            {
+                p143.pic=45
+            }else
+            {
+                p143.pic=p143.pic+1
+            }
+        
+Picture p142
+    Attributes
+        ID               : 33
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 239
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p142.pic==48)
+            {
+                p142.pic=45
+            }else
+            {
+                p142.pic=p142.pic+1
+            }
+        
+Picture p141
+    Attributes
+        ID               : 34
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 226
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p141.pic==48)
+            {
+                p141.pic=45
+            }else
+            {
+                p141.pic=p141.pic+1
+            }
+        
+Picture p140
+    Attributes
+        ID               : 35
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 213
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p140.pic==48)
+            {
+                p140.pic=45
+            }else
+            {
+                p140.pic=p140.pic+1
+            }
+        
+Picture p139
+    Attributes
+        ID               : 36
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 200
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p139.pic==48)
+            {
+                p139.pic=45
+            }else
+            {
+                p139.pic=p139.pic+1
+            }
+        
+Picture p138
+    Attributes
+        ID               : 37
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 187
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p138.pic==48)
+            {
+                p138.pic=45
+            }else
+            {
+                p138.pic=p138.pic+1
+            }
+        
+Picture p137
+    Attributes
+        ID               : 38
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 174
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p137.pic==48)
+            {
+                p137.pic=45
+            }else
+            {
+                p137.pic=p137.pic+1
+            }
+        
+Picture p136
+    Attributes
+        ID               : 39
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 161
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p136.pic==48)
+            {
+                p136.pic=45
+            }else
+            {
+                p136.pic=p136.pic+1
+            }
+        
+Picture p135
+    Attributes
+        ID               : 40
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 148
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p135.pic==48)
+            {
+                p135.pic=45
+            }else
+            {
+                p135.pic=p135.pic+1
+            }
+        
+Picture p134
+    Attributes
+        ID               : 41
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 135
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p134.pic==48)
+            {
+                p134.pic=45
+            }else
+            {
+                p134.pic=p134.pic+1
+            }
+        
+Picture p133
+    Attributes
+        ID               : 42
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 122
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p133.pic==48)
+            {
+                p133.pic=45
+            }else
+            {
+                p133.pic=p133.pic+1
+            }
+        
+Picture p132
+    Attributes
+        ID               : 43
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 109
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p132.pic==48)
+            {
+                p132.pic=45
+            }else
+            {
+                p132.pic=p132.pic+1
+            }
+        
+Picture p131
+    Attributes
+        ID               : 44
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 96
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p131.pic==48)
+            {
+                p131.pic=45
+            }else
+            {
+                p131.pic=p131.pic+1
+            }
+        
+Picture p130
+    Attributes
+        ID               : 45
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 83
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p130.pic==48)
+            {
+                p130.pic=45
+            }else
+            {
+                p130.pic=p130.pic+1
+            }
+        
+Picture p129
+    Attributes
+        ID               : 46
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 70
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p129.pic==48)
+            {
+                p129.pic=45
+            }else
+            {
+                p129.pic=p129.pic+1
+            }
+        
+Picture p128
+    Attributes
+        ID               : 47
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 57
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p128.pic==48)
+            {
+                p128.pic=45
+            }else
+            {
+                p128.pic=p128.pic+1
+            }
+        
+Picture p127
+    Attributes
+        ID               : 48
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 44
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p127.pic==48)
+            {
+                p127.pic=45
+            }else
+            {
+                p127.pic=p127.pic+1
+            }
+        
+Picture p126
+    Attributes
+        ID               : 49
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 31
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p126.pic==48)
+            {
+                p126.pic=45
+            }else
+            {
+                p126.pic=p126.pic+1
+            }
+        
+Picture p125
+    Attributes
+        ID               : 50
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 18
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p125.pic==48)
+            {
+                p125.pic=45
+            }else
+            {
+                p125.pic=p125.pic+1
+            }
+        
+Picture p124
+    Attributes
+        ID               : 51
+        Scope            : global
+        Send Component ID: disabled
+        x coordinate     : 5
+        y coordinate     : 155
+        Width            : 10
+        Height           : 24
+        Locked           : no
+        Picture ID       : 45
+    
+    Events
+        Touch Release Event
+            if(p124.pic==48)
+            {
+                p124.pic=45
+            }else
+            {
+                p124.pic=p124.pic+1
+            }
+        
+Picture p25
+    Attributes
+        ID               : 52
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 0
+        y coordinate     : 93
+        Width            : 320
+        Height           : 10
+        Locked           : no
+        Picture ID       : 49
+    
+Picture p26
+    Attributes
+        ID               : 53
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 0
+        y coordinate     : 144
+        Width            : 320
+        Height           : 10
+        Locked           : no
+        Picture ID       : 50
+    
+Picture pProgram
+    Attributes
+        ID               : 61
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 5
+        y coordinate     : 4
+        Width            : 32
+        Height           : 32
+        Locked           : no
+        Picture ID       : 40
+    
+    Events
+        Touch Press Event
+            if(pProgram.pic==40)
+            {
+                pProgram.pic=41
+                t0.txt="Working days"
+            }else if(pProgram.pic==41)
+            {
+                pProgram.pic=42
+                t0.txt="Week End"
+            }else if(pProgram.pic==42)
+            {
+                pProgram.pic=40
+                t0.txt="Daily"
+            }
+            timelinex.en=1
+        
+        Touch Release Event
+            for(cnt.val=0;cnt.val<5;cnt.val++)
+            {
+                printh 41 41 FF FF FF
+            }
+        
+Button bSave
+    Attributes
+        ID                        : 63
+        Scope                     : local
+        Send Component ID         : disabled
+        x coordinate              : 7
+        y coordinate              : 202
+        Width                     : 100
+        Height                    : 30
+        Locked                    : no
+        Fill                      : solid color
+        Style                     : 3D auto
+        Font ID                   : 6
+        Back. Color               : 64328
+        Back. Picture ID (Pressed): 65534
+        Back. Color (Pressed)     : 1024
+        Font Color (Unpressed)    : 0
+        Font Color (Pressed)      : 0
+        Horizontal Alignment      : center
+        Vertical Alignment        : center
+        State                     : unpressed
+        Text                      : Save
+        Max. Text Size            : 10
+        Word wrap                 : disabled
+        Horizontal Spacing        : 0
+        Vertical Spacing          : 0
+    
+    Events
+        Touch Press Event
+            save.en=1
+        
+        Touch Release Event
+            for(cnt.val=0;cnt.val<5;cnt.val++)
+            {
+                printh 40 40 FF FF FF
+            }
+        
+Timer timelinex
+    Attributes
+        ID         : 79
+        Scope      : local
+        Locked     : no
+        Period (ms): 50
+        Enabled    : yes
+    
+    Events
+        Timer Event
+            tempPartTot.val=0
+            cov tlx1.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,7
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val*1
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p100.pic=tempPic.val
+            cov tlx1.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,6
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*100
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p101.pic=tempPic.val
+            cov tlx1.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,5
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*1000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/100
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p102.pic=tempPic.val
+            cov tlx1.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,4
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/1000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p103.pic=tempPic.val
+            cov tlx1.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,3
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*100000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p104.pic=tempPic.val
+            cov tlx1.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,2
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*1000000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/100000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p105.pic=tempPic.val
+            cov tlx1.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,1
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10000000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/1000000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p106.pic=tempPic.val
+            cov tlx1.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,0
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempX.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10000000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p107.pic=tempPic.val
+            tempPartTot.val=0
+            cov tlx2.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,7
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val*1
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p108.pic=tempPic.val
+            cov tlx2.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,6
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*100
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p109.pic=tempPic.val
+            cov tlx2.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,5
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*1000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/100
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p110.pic=tempPic.val
+            cov tlx2.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,4
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/1000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p111.pic=tempPic.val
+            cov tlx2.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,3
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*100000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p112.pic=tempPic.val
+            cov tlx2.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,2
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*1000000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/100000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p113.pic=tempPic.val
+            cov tlx2.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,1
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10000000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/1000000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p114.pic=tempPic.val
+            cov tlx2.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,0
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempX.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10000000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p115.pic=tempPic.val
+            tempPartTot.val=0
+            cov tlx3.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,7
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val*1
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p116.pic=tempPic.val
+            cov tlx3.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,6
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*100
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p117.pic=tempPic.val
+            cov tlx3.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,5
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*1000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/100
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p118.pic=tempPic.val
+            cov tlx3.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,4
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/1000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p119.pic=tempPic.val
+            cov tlx3.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,3
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*100000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p120.pic=tempPic.val
+            cov tlx3.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,2
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*1000000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/100000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p121.pic=tempPic.val
+            cov tlx3.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,1
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10000000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/1000000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p122.pic=tempPic.val
+            cov tlx3.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,0
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempX.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10000000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p123.pic=tempPic.val
+            tempPartTot.val=0
+            cov tlx4.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,7
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val*1
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p124.pic=tempPic.val
+            cov tlx4.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,6
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*100
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p125.pic=tempPic.val
+            cov tlx4.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,5
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*1000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/100
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p126.pic=tempPic.val
+            cov tlx4.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,4
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/1000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p127.pic=tempPic.val
+            cov tlx4.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,3
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*100000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p128.pic=tempPic.val
+            cov tlx4.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,2
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*1000000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/100000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p129.pic=tempPic.val
+            cov tlx4.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,1
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10000000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/1000000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p130.pic=tempPic.val
+            cov tlx4.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,0
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempX.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10000000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p131.pic=tempPic.val
+            tempPartTot.val=0
+            cov tlx5.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,7
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val*1
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p132.pic=tempPic.val
+            cov tlx5.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,6
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*100
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p133.pic=tempPic.val
+            cov tlx5.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,5
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*1000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/100
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p134.pic=tempPic.val
+            cov tlx5.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,4
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/1000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p135.pic=tempPic.val
+            cov tlx5.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,3
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*100000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p136.pic=tempPic.val
+            cov tlx5.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,2
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*1000000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/100000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p137.pic=tempPic.val
+            cov tlx5.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,1
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10000000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/1000000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p138.pic=tempPic.val
+            cov tlx5.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,0
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempX.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10000000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p139.pic=tempPic.val
+            tempPartTot.val=0
+            cov tlx6.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,7
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val*1
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p140.pic=tempPic.val
+            cov tlx6.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,6
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*100
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p141.pic=tempPic.val
+            cov tlx6.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,5
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*1000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/100
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p142.pic=tempPic.val
+            cov tlx6.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,4
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/1000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p143.pic=tempPic.val
+            cov tlx6.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,3
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*100000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p144.pic=tempPic.val
+            cov tlx6.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,2
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*1000000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/100000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p145.pic=tempPic.val
+            cov tlx6.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,1
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempInt.val*10000000
+            tempPart.val=tempX.val-tempPart.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/1000000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p146.pic=tempPic.val
+            cov tlx6.txt,tempX.val,0
+            cov tempX.val,tempStr.txt,0
+            cov tempStr.txt,tempInt.val,0
+            tempPart.val=tempX.val
+            tempPartx.val=tempPart.val-tempPartTot.val
+            tempPart.val=tempPartx.val/10000000
+            tempPartTot.val=tempPartTot.val+tempPartx.val
+            if(tempPart.val==1)
+            {
+                tempPic.val=45
+            }else if(tempPart.val==2)
+            {
+                tempPic.val=46
+            }else if(tempPart.val==3)
+            {
+                tempPic.val=47
+            }else if(tempPart.val==4)
+            {
+                tempPic.val=48
+            }
+            p147.pic=tempPic.val
+            cov tld.txt,week.val,0
+            cov tld.txt,tempd.val,6
+            ddd.val=tempd.val*10
+            dd.val=week.val-ddd.val
+            tempdtot.val=dd.val/1
+            w7.val=dd.val/1
+            if(w7.val==9)
+            {
+                vis w7,0
+            }else
+            {
+                vis w7,1
+            }
+            cov tld.txt,tempd.val,5
+            ddd.val=tempd.val*100
+            dd.val=week.val-ddd.val-tempdtot.val
+            tempdtot.val=tempdtot.val+dd.val/10
+            w6.val=dd.val/10
+            if(w6.val==9)
+            {
+                vis w6,0
+            }else
+            {
+                vis w6,1
+            }
+            cov tld.txt,tempd.val,4
+            ddd.val=tempd.val*1000
+            dd.val=week.val-ddd.val-tempdtot.val
+            tempdtot.val=tempdtot.val+dd.val/100
+            w5.val=dd.val/100
+            if(w5.val==9)
+            {
+                vis w5,0
+            }else
+            {
+                vis w5,1
+            }
+            cov tld.txt,tempd.val,3
+            ddd.val=tempd.val*10000
+            dd.val=week.val-ddd.val-tempdtot.val
+            tempdtot.val=tempdtot.val+dd.val/1000
+            w4.val=dd.val/1000
+            if(w4.val==9)
+            {
+                vis w4,0
+            }else
+            {
+                vis w4,1
+            }
+            cov tld.txt,tempd.val,2
+            ddd.val=tempd.val*100000
+            dd.val=week.val-ddd.val-tempdtot.val
+            tempdtot.val=tempdtot.val+dd.val/10000
+            w3.val=dd.val/10000
+            if(w3.val==9)
+            {
+                vis w3,0
+            }else
+            {
+                vis w3,1
+            }
+            cov tld.txt,tempd.val,1
+            ddd.val=tempd.val*1000000
+            dd.val=week.val-ddd.val-tempdtot.val
+            tempdtot.val=tempdtot.val+dd.val/100000
+            w2.val=dd.val/100000
+            if(w2.val==9)
+            {
+                vis w2,0
+            }else
+            {
+                vis w2,1
+            }
+            dd.val=week.val-tempdtot.val
+            tempdtot.val=tempdtot.val+dd.val/1000000
+            w1.val=dd.val/1000000
+            if(w1.val==9)
+            {
+                vis w1,0
+            }else
+            {
+                vis w1,1
+            }
+            timelinex.en=0
+        
+Timer save
+    Attributes
+        ID         : 97
+        Scope      : local
+        Locked     : no
+        Period (ms): 50
+        Enabled    : yes
+    
+    Events
+        Timer Event
+            temp.txt=""
+            if(p107.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p107.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p107.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p107.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p106.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p106.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p106.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p106.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p105.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p105.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p105.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p105.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p104.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p104.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p104.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p104.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p103.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p103.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p103.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p103.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p102.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p102.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p102.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p102.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p101.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p101.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p101.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p101.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p100.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p100.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p100.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p100.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            tlx1.txt=temp.txt
+            temp.txt=""
+            if(p115.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p115.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p115.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p115.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p114.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p114.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p114.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p114.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p113.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p113.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p113.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p113.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p112.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p112.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p112.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p112.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p111.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p111.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p111.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p111.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p110.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p110.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p110.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p110.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p109.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p109.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p109.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p109.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p108.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p108.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p108.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p108.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            tlx2.txt=temp.txt
+            temp.txt=""
+            if(p123.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p123.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p123.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p123.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p122.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p122.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p122.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p122.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p121.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p121.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p121.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p121.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p120.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p120.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p120.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p120.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p119.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p119.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p119.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p119.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p118.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p118.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p118.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p118.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p117.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p117.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p117.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p117.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p116.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p116.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p116.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p116.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            tlx3.txt=temp.txt
+            temp.txt=""
+            if(p131.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p131.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p131.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p131.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p130.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p130.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p130.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p130.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p129.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p129.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p129.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p129.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p128.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p128.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p128.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p128.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p127.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p127.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p127.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p127.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p126.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p126.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p126.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p126.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p125.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p125.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p125.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p125.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p124.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p124.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p124.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p124.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            tlx4.txt=temp.txt
+            temp.txt=""
+            if(p139.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p139.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p139.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p139.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p138.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p138.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p138.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p138.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p137.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p137.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p137.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p137.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p136.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p136.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p136.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p136.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p135.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p135.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p135.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p135.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p134.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p134.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p134.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p134.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p133.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p133.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p133.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p133.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p132.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p132.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p132.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p132.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            tlx5.txt=temp.txt
+            temp.txt=""
+            if(p147.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p147.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p147.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p147.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p146.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p146.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p146.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p146.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p145.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p145.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p145.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p145.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p144.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p144.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p144.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p144.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p143.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p143.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p143.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p143.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p142.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p142.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p142.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p142.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p141.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p141.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p141.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p141.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            if(p140.pic==45)
+            {
+                temp.txt=temp.txt+"1"
+            }else if(p140.pic==46)
+            {
+                temp.txt=temp.txt+"2"
+            }else if(p140.pic==47)
+            {
+                temp.txt=temp.txt+"3"
+            }else if(p140.pic==48)
+            {
+                temp.txt=temp.txt+"4"
+            }
+            tlx6.txt=temp.txt
+            tempd.val=w1.val*1000000
+            week.val=tempd.val
+            tempd.val=w2.val*100000
+            week.val=week.val+tempd.val
+            tempd.val=w3.val*10000
+            week.val=week.val+tempd.val
+            tempd.val=w4.val*1000
+            week.val=week.val+tempd.val
+            tempd.val=w5.val*100
+            week.val=week.val+tempd.val
+            tempd.val=w6.val*10
+            week.val=week.val+tempd.val
+            tempd.val=w7.val
+            week.val=week.val+tempd.val
+            cov week.val,tld.txt,0
+            strlen tld.txt,lenx.val
+            while(lenx.val<7)
+            {
+                i.txt="9"+tld.txt
+                tld.txt=i.txt
+                strlen tld.txt,lenx.val
+            }
+            save.en=0
+        

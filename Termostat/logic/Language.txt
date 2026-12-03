@@ -1,0 +1,89 @@
+Page Language
+    Attributes
+        ID               : 0
+        Scope            : local
+        Send Component ID: disabled
+        Width            : 320
+        Locked           : no
+        Fill             : solid color
+        Back. Color      : 0
+    
+    Events
+        Preinitialize Event
+            if(vLanguage.val==0)
+            {
+                bLanguage.txt="English"
+            }else if(vLanguage.val==1)
+            {
+                bLanguage.txt="Italiano"
+            }
+        
+Variable (int32) cnt
+    Attributes
+        ID    : 2
+        Scope : local
+        Locked: no
+        Value : 0
+    
+Variable (int32) vLanguage
+    Attributes
+        ID    : 3
+        Scope : global
+        Locked: no
+        Value : 0
+    
+Picture p0
+    Attributes
+        ID               : 1
+        Scope            : local
+        Send Component ID: disabled
+        x coordinate     : 262
+        y coordinate     : 183
+        Width            : 44
+        Height           : 40
+        Locked           : no
+        Picture ID       : 44
+    
+    Events
+        Touch Release Event
+            page Settings
+        
+Dual-state Button bLanguage
+    Attributes
+        ID                        : 4
+        Scope                     : local
+        Send Component ID         : disabled
+        x coordinate              : 103
+        y coordinate              : 92
+        Width                     : 126
+        Height                    : 60
+        Locked                    : no
+        Fill                      : solid color
+        Style                     : 3D up
+        Font ID                   : 0
+        Back. Color (Unpressed)   : 64288
+        Back. Picture ID (Pressed): 65535
+        Back. Color (Pressed)     : 64288
+        Font Color (Unpressed)    : 0
+        Font Color (Pressed)      : 65535
+        Horizontal Alignment      : center
+        Vertical Alignment        : center
+        State                     : unpressed
+        Text                      : English
+        Max. Text Size            : 10
+        Word wrap                 : disabled
+        Horizontal Spacing        : 0
+        Vertical Spacing          : 0
+    
+    Events
+        Touch Press Event
+            if(vLanguage.val==0)
+            {
+                vLanguage.val=1
+                bLanguage.txt="Italiano"
+            }else if(vLanguage.val==1)
+            {
+                vLanguage.val=0
+                bLanguage.txt="English"
+            }
+        
